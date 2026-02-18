@@ -1,0 +1,5 @@
+{
+  "name": "Copia",
+  "description": "Uma aplicação web para gestão de empresas de regularização, construída com uma arquitetura moderna, segura e escalável, pronta para deploy em Netlify/Vercel.",
+  "requestFramePermissions": []
+}
